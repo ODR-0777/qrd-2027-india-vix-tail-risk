@@ -1,0 +1,33 @@
+{
+  "source": "Yahoo Finance chart API via yfinance",
+  "tickers": [
+    "^NSEI",
+    "^INDIAVIX"
+  ],
+  "start": "2010-04-13",
+  "end": "2026-12-07",
+  "observations_clean": 4074,
+  "evaluation_observations": 3323,
+  "window": 750,
+  "alpha": 0.05,
+  "retrieved_utc": "2026-12-07T08:29:12.142616+00:00"
+}
+
+METRICS
+                             n  violations  violation_rate  kupiec_LR  kupiec_p  mean_return  rmse_abs    qlike  mean_exceedance  mean_ES_forecast  avg_sig
+Historical simulation  3323.0       164.0         0.04935    0.02941   0.86385      0.00044   0.00696 -8.41811          0.02356           0.02367  0.00922
+EWMA                   3323.0       191.0         0.05748    3.74022   0.05312      0.00044   0.00696 -8.41811          0.02047           0.01903  0.00922
+GARCH(1,1)             3323.0       165.0         0.04965    0.00840   0.92699      0.00044   0.00699 -8.38738          0.02222           0.01944  0.00942
+VIX-augmented HAR      3323.0        69.0         0.02076   75.98726   0.00000      0.00044   0.00823 -8.32898          0.02669           0.02542  0.01232
+
+REGIME
+                                      n  violations  violation_rate  kupiec_LR  kupiec_p  mean_return  rmse_abs    qlike  mean_exceedance  mean_ES_forecast  avg_sig
+regime   model                                                                                                                                                     
+high VIX Historical simulation  1664.0       130.0         0.07812   23.83405   0.00000      0.00003   0.00872 -7.87675          0.02549           0.02548  0.01139
+         EWMA                   1664.0       115.0         0.06911   11.49153   0.00070      0.00003   0.00872 -7.87675          0.02514           0.02349  0.01139
+         GARCH(1,1)             1664.0       114.0         0.06851   10.81289   0.00101      0.00003   0.00873 -7.83570          0.02549           0.02299  0.01114
+         VIX-augmented HAR      1664.0        50.0         0.03005   16.17000   0.00006      0.00003   0.01035 -7.85520          0.03035           0.03124  0.01515
+low VIX  Historical simulation  1659.0        34.0         0.02049   38.75715   0.00000      0.00085   0.00456 -8.96110          0.01619           0.02186  0.00705
+         EWMA                   1659.0        76.0         0.04581    0.62989   0.42739      0.00085   0.00456 -8.96110          0.01342           0.01455  0.00705
+         GARCH(1,1)             1659.0        51.0         0.03074   14.92930   0.00011      0.00085   0.00464 -8.94071          0.01490           0.01587  0.00770
+         VIX-augmented HAR      1659.0        19.0         0.01145   74.45608   0.00000      0.00085   0.00531 -8.80419          0.01706           0.01958  0.00949

@@ -1,0 +1,8 @@
+yfinance
+arch
+scikit-learn
+pandas
+numpy
+scipy
+matplotlib
+statsmodels

@@ -1,0 +1,14 @@
+{
+  "source": "Yahoo Finance chart API via yfinance",
+  "tickers": [
+    "^NSEI",
+    "^INDIAVIX"
+  ],
+  "start": "2010-04-13",
+  "end": "2026-12-07",
+  "observations_clean": 4074,
+  "evaluation_observations": 3323,
+  "window": 750,
+  "alpha": 0.05,
+  "retrieved_utc": "2026-12-07T08:29:12.142616+00:00"
+}
